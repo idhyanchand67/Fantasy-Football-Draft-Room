@@ -40,15 +40,11 @@
   "tag": "RISK"
  },
  "antonio williams": {
-  "note": "Questionable \u2014 Knee (auto, via Sleeper)",
-  "tag": "RISK"
+  "note": "Doubtful \u2014 Knee - Meniscus (auto, via Sleeper)",
+  "tag": "OUT"
  },
  "arian smith": {
   "note": "IR \u2014 Knee (auto, via Sleeper)",
-  "tag": "OUT"
- },
- "athan kaliakmanis": {
-  "note": "Out \u2014 Coach's Decision (auto, via Sleeper)",
   "tag": "OUT"
  },
  "ben skowronek": {
@@ -64,8 +60,8 @@
   "tag": "OUT"
  },
  "bhayshul tuten": {
-  "note": "Out \u2014 Ankle (auto, via Sleeper)",
-  "tag": "OUT"
+  "note": "Questionable \u2014 Ankle (auto, via Sleeper)",
+  "tag": "RISK"
  },
  "blake grupe": {
   "note": "IR \u2014 Knee (auto, via Sleeper)",
@@ -80,16 +76,16 @@
   "tag": "OUT"
  },
  "brenen thompson": {
-  "note": "Out \u2014 Hamstring (auto, via Sleeper)",
-  "tag": "OUT"
+  "note": "Questionable \u2014 Hamstring (auto, via Sleeper)",
+  "tag": "RISK"
  },
  "brenton strange": {
-  "note": "Out \u2014 Concussion (auto, via Sleeper)",
-  "tag": "OUT"
+  "note": "Questionable \u2014 Concussion (auto, via Sleeper)",
+  "tag": "RISK"
  },
  "brevin jordan": {
-  "note": "Out \u2014 Foot (auto, via Sleeper)",
-  "tag": "OUT"
+  "note": "Questionable \u2014 Finger (auto, via Sleeper)",
+  "tag": "RISK"
  },
  "brian robinson": {
   "note": "IR \u2014 Hamstring (auto, via Sleeper)",
@@ -108,8 +104,8 @@
   "tag": "OUT"
  },
  "brock purdy": {
-  "note": "Out \u2014 Ankle (auto, via Sleeper)",
-  "tag": "OUT"
+  "note": "Questionable \u2014 Ankle (auto, via Sleeper)",
+  "tag": "RISK"
  },
  "bryce ford wheaton": {
   "note": "Questionable \u2014 Achilles (auto, via Sleeper)",
@@ -132,8 +128,8 @@
   "tag": "RISK"
  },
  "carson beck": {
-  "note": "Out \u2014 Back (auto, via Sleeper)",
-  "tag": "OUT"
+  "note": "Questionable \u2014 Back (auto, via Sleeper)",
+  "tag": "RISK"
  },
  "carson steele": {
   "note": "Questionable \u2014 Shoulder (auto, via Sleeper)",
@@ -141,14 +137,6 @@
  },
  "carson towt": {
   "note": "IR (auto, via Sleeper)",
-  "tag": "OUT"
- },
- "carson wentz": {
-  "note": "Out \u2014 Coach's Decision (auto, via Sleeper)",
-  "tag": "OUT"
- },
- "case keenum": {
-  "note": "Out \u2014 Coach's Decision (auto, via Sleeper)",
   "tag": "OUT"
  },
  "caullin lacy": {
@@ -184,12 +172,8 @@
   "tag": "OUT"
  },
  "christian watson": {
-  "note": "Out \u2014 Concussion (auto, via Sleeper)",
-  "tag": "OUT"
- },
- "cj donaldson": {
-  "note": "Out \u2014 Coach's Decision (auto, via Sleeper)",
-  "tag": "OUT"
+  "note": "Questionable \u2014 Concussion (auto, via Sleeper)",
+  "tag": "RISK"
  },
  "cole burgess": {
   "note": "IR (auto, via Sleeper)",
@@ -197,10 +181,6 @@
  },
  "cole kmet": {
   "note": "IR \u2014 Knee (auto, via Sleeper)",
-  "tag": "OUT"
- },
- "cole payton": {
-  "note": "Out \u2014 Coach's Decision (auto, via Sleeper)",
   "tag": "OUT"
  },
  "cole turner": {
@@ -220,12 +200,8 @@
   "tag": "RISK"
  },
  "dallas goedert": {
-  "note": "Out \u2014 Shoulder (auto, via Sleeper)",
-  "tag": "OUT"
- },
- "dallen bentley": {
-  "note": "Out \u2014 Coach's Decision (auto, via Sleeper)",
-  "tag": "OUT"
+  "note": "Questionable \u2014 Shoulder (auto, via Sleeper)",
+  "tag": "RISK"
  },
  "dan chisena": {
   "note": "Questionable (auto, via Sleeper)",
@@ -272,19 +248,19 @@
   "tag": "RISK"
  },
  "denzel boston": {
-  "note": "Out \u2014 Quadriceps (auto, via Sleeper)",
-  "tag": "OUT"
+  "note": "Questionable \u2014 Quadriceps (auto, via Sleeper)",
+  "tag": "RISK"
  },
  "derek carr": {
   "note": "NA \u2014 Personal (auto, via Sleeper)",
   "tag": "OUT"
  },
  "derius davis": {
-  "note": "Out \u2014 Concussion (auto, via Sleeper)",
-  "tag": "OUT"
+  "note": "Questionable \u2014 Concussion (auto, via Sleeper)",
+  "tag": "RISK"
  },
  "deshaun watson": {
-  "note": "Out \u2014 Knee (auto, via Sleeper)",
+  "note": "IR \u2014 Knee - ACL (auto, via Sleeper)",
   "tag": "OUT"
  },
  "desmond reid": {
@@ -305,10 +281,6 @@
  },
  "dezhaun stribling": {
   "note": "IR \u2014 Ankle (auto, via Sleeper)",
-  "tag": "OUT"
- },
- "dillon gabriel": {
-  "note": "Out \u2014 Coach's Decision (auto, via Sleeper)",
   "tag": "OUT"
  },
  "dj montgomery": {
@@ -343,8 +315,8 @@
   "note": "Out \u2014 Ankle (auto, via Sleeper)",
   "tag": "OUT"
  },
- "drew allar": {
-  "note": "Out \u2014 Coach's Decision (auto, via Sleeper)",
+ "drew lock": {
+  "note": "IR \u2014 Elbow (auto, via Sleeper)",
   "tag": "OUT"
  },
  "dt sheffield": {
@@ -363,23 +335,11 @@
   "note": "IR \u2014 Calf (auto, via Sleeper)",
   "tag": "OUT"
  },
- "easton stick": {
-  "note": "Out \u2014 Coach's Decision (auto, via Sleeper)",
-  "tag": "OUT"
- },
- "eli heidenreich": {
-  "note": "Out \u2014 Coach's Decision (auto, via Sleeper)",
-  "tag": "OUT"
- },
  "elijah arroyo": {
   "note": "IR \u2014 Shoulder (auto, via Sleeper)",
   "tag": "OUT"
  },
  "elijah sarratt": {
-  "note": "Out \u2014 Coach's Decision (auto, via Sleeper)",
-  "tag": "OUT"
- },
- "emanuel wilson": {
   "note": "Out \u2014 Coach's Decision (auto, via Sleeper)",
   "tag": "OUT"
  },
@@ -415,10 +375,6 @@
   "note": "IR \u2014 Elbow (auto, via Sleeper)",
   "tag": "OUT"
  },
- "garrett nussmeier": {
-  "note": "Out \u2014 Coach's Decision (auto, via Sleeper)",
-  "tag": "OUT"
- },
  "gee scott": {
   "note": "Questionable (auto, via Sleeper)",
   "tag": "RISK"
@@ -433,10 +389,6 @@
  },
  "graham mertz": {
   "note": "IR \u2014 Knee - ACL (auto, via Sleeper)",
-  "tag": "OUT"
- },
- "grant calcaterra": {
-  "note": "Out \u2014 Coach's Decision (auto, via Sleeper)",
   "tag": "OUT"
  },
  "grant dubose": {
@@ -461,10 +413,6 @@
  },
  "hayden large": {
   "note": "IR (auto, via Sleeper)",
-  "tag": "OUT"
- },
- "haynes king": {
-  "note": "Out \u2014 Coach's Decision (auto, via Sleeper)",
   "tag": "OUT"
  },
  "ian thomas": {
@@ -495,17 +443,13 @@
   "note": "Out \u2014 Foot (auto, via Sleeper)",
   "tag": "OUT"
  },
- "jack strand": {
-  "note": "Out \u2014 Coach's Decision (auto, via Sleeper)",
-  "tag": "OUT"
- },
  "jacorey brooks": {
   "note": "Questionable (auto, via Sleeper)",
   "tag": "RISK"
  },
  "jahan dotson": {
-  "note": "Out \u2014 Hamstring (auto, via Sleeper)",
-  "tag": "OUT"
+  "note": "Questionable \u2014 Hamstring (auto, via Sleeper)",
+  "tag": "RISK"
  },
  "jake bentley": {
   "note": "NA (auto, via Sleeper)",
@@ -516,8 +460,8 @@
   "tag": "OUT"
  },
  "jake ferguson": {
-  "note": "Out \u2014 Knee (auto, via Sleeper)",
-  "tag": "OUT"
+  "note": "Questionable \u2014 Knee (auto, via Sleeper)",
+  "tag": "RISK"
  },
  "jake tonges": {
   "note": "IR \u2014 Knee (auto, via Sleeper)",
@@ -535,13 +479,9 @@
   "note": "IR \u2014 Knee - PCL (auto, via Sleeper)",
   "tag": "OUT"
  },
- "jalen milroe": {
-  "note": "Out \u2014 Coach's Decision (auto, via Sleeper)",
-  "tag": "OUT"
- },
  "jalen royals": {
-  "note": "Out \u2014 Ankle (auto, via Sleeper)",
-  "tag": "OUT"
+  "note": "Questionable \u2014 Ankle (auto, via Sleeper)",
+  "tag": "RISK"
  },
  "jalen virgil": {
   "note": "Questionable (auto, via Sleeper)",
@@ -560,8 +500,8 @@
   "tag": "OUT"
  },
  "jared wayne": {
-  "note": "Out \u2014 Quadriceps (auto, via Sleeper)",
-  "tag": "OUT"
+  "note": "Questionable \u2014 Quadriceps (auto, via Sleeper)",
+  "tag": "RISK"
  },
  "jared wiley": {
   "note": "IR \u2014 Ankle (auto, via Sleeper)",
@@ -623,10 +563,6 @@
   "note": "Questionable (auto, via Sleeper)",
   "tag": "RISK"
  },
- "jk dobbins": {
-  "note": "Sus \u2014 Personal (auto, via Sleeper)",
-  "tag": "OUT"
- },
  "jmon moore": {
   "note": "Questionable (auto, via Sleeper)",
   "tag": "RISK"
@@ -647,10 +583,6 @@
   "note": "PUP \u2014 Personal (auto, via Sleeper)",
   "tag": "OUT"
  },
- "joey aguilar": {
-  "note": "Out \u2014 Coach's Decision (auto, via Sleeper)",
-  "tag": "OUT"
- },
  "john jiles": {
   "note": "Questionable (auto, via Sleeper)",
   "tag": "RISK"
@@ -664,28 +596,28 @@
   "tag": "OUT"
  },
  "jonathan mingo": {
-  "note": "Out \u2014 Ankle (auto, via Sleeper)",
-  "tag": "OUT"
+  "note": "Questionable \u2014 Ankle (auto, via Sleeper)",
+  "tag": "RISK"
  },
  "jonathon brooks": {
   "note": "IR \u2014 Abdomen (auto, via Sleeper)",
   "tag": "OUT"
  },
  "jordan addison": {
-  "note": "Out \u2014 Thumb (auto, via Sleeper)",
-  "tag": "OUT"
+  "note": "Questionable \u2014 Thumb (auto, via Sleeper)",
+  "tag": "RISK"
  },
  "jordan watkins": {
-  "note": "Out \u2014 Groin (auto, via Sleeper)",
-  "tag": "OUT"
+  "note": "Questionable \u2014 Groin (auto, via Sleeper)",
+  "tag": "RISK"
  },
  "jordan whittington": {
   "note": "IR \u2014 Back (auto, via Sleeper)",
   "tag": "OUT"
  },
  "josh jacobs": {
-  "note": "Out \u2014 Finger (auto, via Sleeper)",
-  "tag": "OUT"
+  "note": "Questionable \u2014 Finger (auto, via Sleeper)",
+  "tag": "RISK"
  },
  "josh kattus": {
   "note": "Questionable (auto, via Sleeper)",
@@ -708,36 +640,28 @@
   "tag": "OUT"
  },
  "justin herbert": {
-  "note": "Out \u2014 Concussion (auto, via Sleeper)",
-  "tag": "OUT"
- },
- "justin joly": {
-  "note": "Out \u2014 Coach's Decision (auto, via Sleeper)",
-  "tag": "OUT"
+  "note": "Questionable \u2014 Concussion (auto, via Sleeper)",
+  "tag": "RISK"
  },
  "juwan johnson": {
-  "note": "Out \u2014 Hamstring (auto, via Sleeper)",
-  "tag": "OUT"
+  "note": "Questionable \u2014 Hamstring (auto, via Sleeper)",
+  "tag": "RISK"
  },
  "kadarius calloway": {
   "note": "Questionable (auto, via Sleeper)",
   "tag": "RISK"
- },
- "kaden wetjen": {
-  "note": "Out \u2014 Coach's Decision (auto, via Sleeper)",
-  "tag": "OUT"
  },
  "kaleb barker": {
   "note": "NA (auto, via Sleeper)",
   "tag": "OUT"
  },
  "kayshon boutte": {
-  "note": "Out \u2014 Hip (auto, via Sleeper)",
-  "tag": "OUT"
+  "note": "Questionable \u2014 Hip (auto, via Sleeper)",
+  "tag": "RISK"
  },
  "keaton mitchell": {
-  "note": "Out \u2014 Knee (auto, via Sleeper)",
-  "tag": "OUT"
+  "note": "Questionable \u2014 Knee (auto, via Sleeper)",
+  "tag": "RISK"
  },
  "kejon owens": {
   "note": "Questionable \u2014 Illness (auto, via Sleeper)",
@@ -755,17 +679,17 @@
   "note": "IR \u2014 Knee - ACL (auto, via Sleeper)",
   "tag": "OUT"
  },
- "kenneth walker": {
-  "note": "Out \u2014 Groin (auto, via Sleeper)",
-  "tag": "OUT"
+ "kenneth gainwell": {
+  "note": "Questionable \u2014 Shoulder (auto, via Sleeper)",
+  "tag": "RISK"
  },
  "kenny yeboah": {
-  "note": "Out (auto, via Sleeper)",
-  "tag": "OUT"
+  "note": "Questionable (auto, via Sleeper)",
+  "tag": "RISK"
  },
  "kimani vidal": {
-  "note": "Questionable \u2014 Knee (auto, via Sleeper)",
-  "tag": "RISK"
+  "note": "Doubtful \u2014 Knee (auto, via Sleeper)",
+  "tag": "OUT"
  },
  "kye robichaux": {
   "note": "Questionable \u2014 Foot (auto, via Sleeper)",
@@ -799,10 +723,6 @@
   "note": "NA (auto, via Sleeper)",
   "tag": "OUT"
  },
- "liljordan humphrey": {
-  "note": "Out \u2014 Coach's Decision (auto, via Sleeper)",
-  "tag": "OUT"
- },
  "lincoln pare": {
   "note": "Questionable (auto, via Sleeper)",
   "tag": "RISK"
@@ -816,8 +736,8 @@
   "tag": "RISK"
  },
  "luke mccaffrey": {
-  "note": "Out \u2014 Neck (auto, via Sleeper)",
-  "tag": "OUT"
+  "note": "Questionable \u2014 Neck (auto, via Sleeper)",
+  "tag": "RISK"
  },
  "luke musgrave": {
   "note": "PUP (auto, via Sleeper)",
@@ -836,7 +756,7 @@
   "tag": "OUT"
  },
  "malik washington": {
-  "note": "Out \u2014 Knee (auto, via Sleeper)",
+  "note": "IR \u2014 Knee - ACL (auto, via Sleeper)",
   "tag": "OUT"
  },
  "malik willis": {
@@ -861,14 +781,6 @@
  },
  "matthew caldwell": {
   "note": "IR (auto, via Sleeper)",
-  "tag": "OUT"
- },
- "matthew wright": {
-  "note": "Out \u2014 Coach's Decision (auto, via Sleeper)",
-  "tag": "OUT"
- },
- "max brosmer": {
-  "note": "Out \u2014 Coach's Decision (auto, via Sleeper)",
   "tag": "OUT"
  },
  "mccallan castles": {
@@ -911,17 +823,13 @@
   "note": "Out \u2014 Quadriceps (auto, via Sleeper)",
   "tag": "OUT"
  },
- "ollie gordon": {
-  "note": "Questionable \u2014 Knee (auto, via Sleeper)",
-  "tag": "RISK"
- },
  "omar cooper": {
   "note": "Out \u2014 Ankle (auto, via Sleeper)",
   "tag": "OUT"
  },
  "parker washington": {
-  "note": "Out \u2014 Shoulder (auto, via Sleeper)",
-  "tag": "OUT"
+  "note": "Questionable \u2014 Shoulder (auto, via Sleeper)",
+  "tag": "RISK"
  },
  "parris campbell": {
   "note": "NA (auto, via Sleeper)",
@@ -975,10 +883,6 @@
   "note": "IR (auto, via Sleeper)",
   "tag": "OUT"
  },
- "robert henry": {
-  "note": "Out \u2014 Coach's Decision (auto, via Sleeper)",
-  "tag": "OUT"
- },
  "robert woods": {
   "note": "NA (auto, via Sleeper)",
   "tag": "OUT"
@@ -988,12 +892,8 @@
   "tag": "OUT"
  },
  "roschon johnson": {
-  "note": "Out \u2014 Ankle (auto, via Sleeper)",
-  "tag": "OUT"
- },
- "sam ehlinger": {
-  "note": "Out \u2014 Coach's Decision (auto, via Sleeper)",
-  "tag": "OUT"
+  "note": "Questionable \u2014 Ankle (auto, via Sleeper)",
+  "tag": "RISK"
  },
  "saquon barkley": {
   "note": "Questionable \u2014 Neck (auto, via Sleeper)",
@@ -1031,10 +931,6 @@
   "note": "IR (auto, via Sleeper)",
   "tag": "OUT"
  },
- "skyler bell": {
-  "note": "Out \u2014 Coach's Decision (auto, via Sleeper)",
-  "tag": "OUT"
- },
  "squirrel white": {
   "note": "NA (auto, via Sleeper)",
   "tag": "OUT"
@@ -1059,17 +955,13 @@
   "note": "NA (auto, via Sleeper)",
   "tag": "OUT"
  },
- "taylen green": {
-  "note": "Out \u2014 Coach's Decision (auto, via Sleeper)",
-  "tag": "OUT"
- },
  "teddy bridgewater": {
   "note": "NA \u2014 Personal (auto, via Sleeper)",
   "tag": "OUT"
  },
  "tee higgins": {
-  "note": "Out \u2014 Hamstring (auto, via Sleeper)",
-  "tag": "OUT"
+  "note": "Questionable \u2014 Hamstring (auto, via Sleeper)",
+  "tag": "RISK"
  },
  "terrance ferguson": {
   "note": "IR \u2014 Ankle (auto, via Sleeper)",
@@ -1077,10 +969,6 @@
  },
  "terry mclaurin": {
   "note": "IR \u2014 Knee (auto, via Sleeper)",
-  "tag": "OUT"
- },
- "theo johnson": {
-  "note": "Out \u2014 Coach's Decision (auto, via Sleeper)",
   "tag": "OUT"
  },
  "thomas yassmin": {
@@ -1131,10 +1019,6 @@
   "note": "IR \u2014 Knee (auto, via Sleeper)",
   "tag": "OUT"
  },
- "ty simpson": {
-  "note": "Out \u2014 Coach's Decision (auto, via Sleeper)",
-  "tag": "OUT"
- },
  "tyjae spears": {
   "note": "IR \u2014 Knee (auto, via Sleeper)",
   "tag": "OUT"
@@ -1144,8 +1028,8 @@
   "tag": "OUT"
  },
  "tyler higbee": {
-  "note": "Out \u2014 Chest (auto, via Sleeper)",
-  "tag": "OUT"
+  "note": "Questionable \u2014 Chest (auto, via Sleeper)",
+  "tag": "RISK"
  },
  "tyler huntley": {
   "note": "IR \u2014 Toe (auto, via Sleeper)",
@@ -1160,8 +1044,8 @@
   "tag": "RISK"
  },
  "tyler shough": {
-  "note": "Questionable \u2014 Shoulder (auto, via Sleeper)",
-  "tag": "RISK"
+  "note": "Out \u2014 Shoulder - AC Joint (auto, via Sleeper)",
+  "tag": "OUT"
  },
  "tyquan thornton": {
   "note": "IR \u2014 Ankle (auto, via Sleeper)",
@@ -1203,17 +1087,9 @@
   "note": "Questionable \u2014 Hamstring (auto, via Sleeper)",
   "tag": "RISK"
  },
- "zach charbonnet": {
-  "note": "Questionable \u2014 Shoulder (auto, via Sleeper)",
-  "tag": "RISK"
- },
- "zach wilson": {
-  "note": "Out \u2014 Coach's Decision (auto, via Sleeper)",
-  "tag": "OUT"
- },
  "zachariah branch": {
-  "note": "Out \u2014 Hamstring (auto, via Sleeper)",
-  "tag": "OUT"
+  "note": "Questionable \u2014 Hamstring (auto, via Sleeper)",
+  "tag": "RISK"
  },
  "zack moss": {
   "note": "Questionable \u2014 Neck (auto, via Sleeper)",
@@ -1224,7 +1100,7 @@
   "tag": "OUT"
  },
  "zonovan knight": {
-  "note": "Out \u2014 Back (auto, via Sleeper)",
+  "note": "Doubtful \u2014 Back (auto, via Sleeper)",
   "tag": "OUT"
  }
 }
