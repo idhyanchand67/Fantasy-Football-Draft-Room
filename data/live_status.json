@@ -123,6 +123,10 @@
   "note": "IR \u2014 Lower Body (auto, via Sleeper)",
   "tag": "OUT"
  },
+ "caleb williams": {
+  "note": "Questionable \u2014 Finger (auto, via Sleeper)",
+  "tag": "RISK"
+ },
  "calvin austin": {
   "note": "IR \u2014 Knee (auto, via Sleeper)",
   "tag": "OUT"
@@ -267,6 +271,10 @@
   "note": "Out \u2014 Shoulder (auto, via Sleeper)",
   "tag": "OUT"
  },
+ "demario douglas": {
+  "note": "Questionable \u2014 Ankle (auto, via Sleeper)",
+  "tag": "RISK"
+ },
  "demond claiborne": {
   "note": "IR \u2014 Knee (auto, via Sleeper)",
   "tag": "OUT"
@@ -339,6 +347,10 @@
   "note": "Out \u2014 Ankle (auto, via Sleeper)",
   "tag": "OUT"
  },
+ "drew allar": {
+  "note": "Out \u2014 Coach's Decision (auto, via Sleeper)",
+  "tag": "OUT"
+ },
  "drew lock": {
   "note": "IR \u2014 Elbow (auto, via Sleeper)",
   "tag": "OUT"
@@ -356,6 +368,10 @@
   "tag": "OUT"
  },
  "easton stick": {
+  "note": "Out \u2014 Coach's Decision (auto, via Sleeper)",
+  "tag": "OUT"
+ },
+ "eli heidenreich": {
   "note": "Out \u2014 Coach's Decision (auto, via Sleeper)",
   "tag": "OUT"
  },
@@ -449,10 +465,6 @@
  },
  "ian thomas": {
   "note": "Questionable \u2014 Ankle (auto, via Sleeper)",
-  "tag": "RISK"
- },
- "ihmir smith marsette": {
-  "note": "Questionable (auto, via Sleeper)",
   "tag": "RISK"
  },
  "irv smith": {
@@ -663,6 +675,10 @@
   "note": "Out \u2014 Ankle (auto, via Sleeper)",
   "tag": "OUT"
  },
+ "jordan addison": {
+  "note": "Questionable \u2014 Thumb (auto, via Sleeper)",
+  "tag": "RISK"
+ },
  "jordan whittington": {
   "note": "IR \u2014 Back (auto, via Sleeper)",
   "tag": "OUT"
@@ -694,6 +710,10 @@
  "kadarius calloway": {
   "note": "Questionable (auto, via Sleeper)",
   "tag": "RISK"
+ },
+ "kaden wetjen": {
+  "note": "Out \u2014 Coach's Decision (auto, via Sleeper)",
+  "tag": "OUT"
  },
  "kaleb barker": {
   "note": "NA (auto, via Sleeper)",
@@ -749,6 +769,10 @@
  },
  "kye robichaux": {
   "note": "Questionable \u2014 Foot (auto, via Sleeper)",
+  "tag": "RISK"
+ },
+ "kyren williams": {
+  "note": "Questionable \u2014 Toe (auto, via Sleeper)",
   "tag": "RISK"
  },
  "kyron hudson": {
@@ -827,10 +851,6 @@
   "note": "Out \u2014 Coach's Decision (auto, via Sleeper)",
   "tag": "OUT"
  },
- "marvin harrison": {
-  "note": "Questionable \u2014 Hamstring (auto, via Sleeper)",
-  "tag": "RISK"
- },
  "marvin jones": {
   "note": "Questionable (auto, via Sleeper)",
   "tag": "RISK"
@@ -871,10 +891,6 @@
   "note": "Out \u2014 Shoulder (auto, via Sleeper)",
   "tag": "OUT"
  },
- "michael pittman": {
-  "note": "Questionable \u2014 Foot (auto, via Sleeper)",
-  "tag": "RISK"
- },
  "michael wilson": {
   "note": "IR \u2014 Neck (auto, via Sleeper)",
   "tag": "OUT"
@@ -903,6 +919,10 @@
   "note": "Out \u2014 Groin (auto, via Sleeper)",
   "tag": "OUT"
  },
+ "nick mullens": {
+  "note": "Out \u2014 Coach's Decision (auto, via Sleeper)",
+  "tag": "OUT"
+ },
  "nikko remigio": {
   "note": "Out \u2014 Concussion (auto, via Sleeper)",
   "tag": "OUT"
@@ -915,6 +935,10 @@
   "note": "Out \u2014 Quadriceps (auto, via Sleeper)",
   "tag": "OUT"
  },
+ "ollie gordon": {
+  "note": "Questionable \u2014 Ankle (auto, via Sleeper)",
+  "tag": "RISK"
+ },
  "omar cooper": {
   "note": "Out \u2014 Ankle (auto, via Sleeper)",
   "tag": "OUT"
@@ -926,10 +950,6 @@
  "parris campbell": {
   "note": "NA (auto, via Sleeper)",
   "tag": "OUT"
- },
- "pat freiermuth": {
-  "note": "Questionable \u2014 Illness (auto, via Sleeper)",
-  "tag": "RISK"
  },
  "patrick taylor": {
   "note": "Questionable (auto, via Sleeper)",
@@ -967,8 +987,16 @@
   "note": "NA (auto, via Sleeper)",
   "tag": "OUT"
  },
+ "reggie gilliam": {
+  "note": "Questionable \u2014 Knee (auto, via Sleeper)",
+  "tag": "RISK"
+ },
  "ricky pearsall": {
   "note": "IR \u2014 Knee - PCL (auto, via Sleeper)",
+  "tag": "OUT"
+ },
+ "rico dowdle": {
+  "note": "Out \u2014 Concussion (auto, via Sleeper)",
   "tag": "OUT"
  },
  "rj maryland": {
@@ -997,6 +1025,10 @@
  },
  "seth mcgowan": {
   "note": "Out \u2014 Hamstring (auto, via Sleeper)",
+  "tag": "OUT"
+ },
+ "seydou traore": {
+  "note": "Out \u2014 Calf (auto, via Sleeper)",
   "tag": "OUT"
  },
  "shane buechele": {
