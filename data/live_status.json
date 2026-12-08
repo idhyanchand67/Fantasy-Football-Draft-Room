@@ -139,10 +139,6 @@
   "note": "Out \u2014 Back (auto, via Sleeper)",
   "tag": "OUT"
  },
- "carson steele": {
-  "note": "Questionable \u2014 Shoulder (auto, via Sleeper)",
-  "tag": "RISK"
- },
  "carson towt": {
   "note": "IR (auto, via Sleeper)",
   "tag": "OUT"
@@ -161,6 +157,10 @@
  },
  "cedrick wilson": {
   "note": "Questionable \u2014 Knee (auto, via Sleeper)",
+  "tag": "RISK"
+ },
+ "ceedee lamb": {
+  "note": "Questionable \u2014 Ankle (auto, via Sleeper)",
   "tag": "RISK"
  },
  "chase roberts": {
@@ -221,10 +221,6 @@
  },
  "connor hulstein": {
   "note": "Questionable (auto, via Sleeper)",
-  "tag": "RISK"
- },
- "dalevon campbell": {
-  "note": "Questionable \u2014 Leg (auto, via Sleeper)",
   "tag": "RISK"
  },
  "dallas goedert": {
@@ -647,10 +643,6 @@
   "note": "NA (auto, via Sleeper)",
   "tag": "OUT"
  },
- "joe mixon": {
-  "note": "Questionable \u2014 Foot (auto, via Sleeper)",
-  "tag": "RISK"
- },
  "joe royer": {
   "note": "PUP \u2014 Personal (auto, via Sleeper)",
   "tag": "OUT"
@@ -851,10 +843,6 @@
   "note": "Out \u2014 Coach's Decision (auto, via Sleeper)",
   "tag": "OUT"
  },
- "marvin jones": {
-  "note": "Questionable (auto, via Sleeper)",
-  "tag": "RISK"
- },
  "mason fine": {
   "note": "NA (auto, via Sleeper)",
   "tag": "OUT"
@@ -999,10 +987,6 @@
   "note": "Out \u2014 Concussion (auto, via Sleeper)",
   "tag": "OUT"
  },
- "rj maryland": {
-  "note": "Questionable \u2014 Hamstring (auto, via Sleeper)",
-  "tag": "RISK"
- },
  "robbie ouzts": {
   "note": "IR (auto, via Sleeper)",
   "tag": "OUT"
@@ -1028,7 +1012,7 @@
   "tag": "OUT"
  },
  "seydou traore": {
-  "note": "Out \u2014 Calf (auto, via Sleeper)",
+  "note": "IR \u2014 Calf (auto, via Sleeper)",
   "tag": "OUT"
  },
  "shane buechele": {
@@ -1070,6 +1054,10 @@
  "tank dell": {
   "note": "Questionable \u2014 Shoulder (auto, via Sleeper)",
   "tag": "RISK"
+ },
+ "tanner conner": {
+  "note": "Out (auto, via Sleeper)",
+  "tag": "OUT"
  },
  "tanner hudson": {
   "note": "IR \u2014 Pectoral (auto, via Sleeper)",
@@ -1189,10 +1177,6 @@
  },
  "tyreek hill": {
   "note": "Questionable \u2014 Knee - ACL (auto, via Sleeper)",
-  "tag": "RISK"
- },
- "tyrone broden": {
-  "note": "Questionable (auto, via Sleeper)",
   "tag": "RISK"
  },
  "tyrone tracy": {
