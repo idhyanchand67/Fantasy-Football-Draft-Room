@@ -247,6 +247,10 @@
   "note": "IR \u2014 Hand (auto, via Sleeper)",
   "tag": "OUT"
  },
+ "deandre carter": {
+  "note": "Questionable \u2014 Abdomen (auto, via Sleeper)",
+  "tag": "RISK"
+ },
  "deebo samuel": {
   "note": "Questionable \u2014 Shoulder (auto, via Sleeper)",
   "tag": "RISK"
@@ -424,8 +428,8 @@
   "tag": "RISK"
  },
  "isiah pacheco": {
-  "note": "IR \u2014 Back (auto, via Sleeper)",
-  "tag": "OUT"
+  "note": "Questionable \u2014 Back (auto, via Sleeper)",
+  "tag": "RISK"
  },
  "jacardia wright": {
   "note": "Out \u2014 Foot (auto, via Sleeper)",
@@ -458,10 +462,6 @@
  "jake tonges": {
   "note": "IR \u2014 Knee (auto, via Sleeper)",
   "tag": "OUT"
- },
- "jakobi meyers": {
-  "note": "Questionable \u2014 Ankle (auto, via Sleeper)",
-  "tag": "RISK"
  },
  "jalen brooks": {
   "note": "IR \u2014 Wrist (auto, via Sleeper)",
@@ -708,7 +708,7 @@
   "tag": "RISK"
  },
  "luke mccaffrey": {
-  "note": "Out \u2014 Neck (auto, via Sleeper)",
+  "note": "IR \u2014 Neck (auto, via Sleeper)",
   "tag": "OUT"
  },
  "luke musgrave": {
@@ -804,8 +804,8 @@
   "tag": "OUT"
  },
  "parker washington": {
-  "note": "Questionable \u2014 Shoulder (auto, via Sleeper)",
-  "tag": "RISK"
+  "note": "Out \u2014 Shoulder - AC Joint (auto, via Sleeper)",
+  "tag": "OUT"
  },
  "parris campbell": {
   "note": "NA (auto, via Sleeper)",
@@ -830,10 +830,6 @@
  "quinshon judkins": {
   "note": "Out \u2014 Concussion (auto, via Sleeper)",
   "tag": "OUT"
- },
- "quintin morris": {
-  "note": "Questionable \u2014 Ankle (auto, via Sleeper)",
-  "tag": "RISK"
  },
  "raheem blackshear": {
   "note": "Questionable (auto, via Sleeper)",
@@ -863,10 +859,6 @@
   "note": "IR (auto, via Sleeper)",
   "tag": "OUT"
  },
- "robert tonyan": {
-  "note": "Questionable \u2014 Illness (auto, via Sleeper)",
-  "tag": "RISK"
- },
  "robert woods": {
   "note": "NA (auto, via Sleeper)",
   "tag": "OUT"
@@ -876,8 +868,8 @@
   "tag": "OUT"
  },
  "seth mcgowan": {
-  "note": "Questionable \u2014 Hamstring (auto, via Sleeper)",
-  "tag": "RISK"
+  "note": "Out \u2014 Hamstring (auto, via Sleeper)",
+  "tag": "OUT"
  },
  "seydou traore": {
   "note": "IR \u2014 Calf (auto, via Sleeper)",
@@ -916,8 +908,8 @@
   "tag": "OUT"
  },
  "tank bigsby": {
-  "note": "IR \u2014 Abdomen (auto, via Sleeper)",
-  "tag": "OUT"
+  "note": "Questionable \u2014 Abdomen (auto, via Sleeper)",
+  "tag": "RISK"
  },
  "tank dell": {
   "note": "Questionable \u2014 Shoulder (auto, via Sleeper)",
@@ -1040,8 +1032,8 @@
   "tag": "OUT"
  },
  "tyrone tracy": {
-  "note": "IR \u2014 Hamstring (auto, via Sleeper)",
-  "tag": "OUT"
+  "note": "Questionable \u2014 Hamstring (auto, via Sleeper)",
+  "tag": "RISK"
  },
  "wandale robinson": {
   "note": "IR \u2014 Ankle (auto, via Sleeper)",
