@@ -159,10 +159,6 @@
   "note": "Questionable (auto, via Sleeper)",
   "tag": "RISK"
  },
- "cedrick wilson": {
-  "note": "Questionable \u2014 Knee (auto, via Sleeper)",
-  "tag": "RISK"
- },
  "ceedee lamb": {
   "note": "Questionable \u2014 Ankle (auto, via Sleeper)",
   "tag": "RISK"
@@ -247,6 +243,10 @@
   "note": "Questionable (auto, via Sleeper)",
   "tag": "RISK"
  },
+ "dan villari": {
+  "note": "Out (auto, via Sleeper)",
+  "tag": "OUT"
+ },
  "dandre swift": {
   "note": "Out \u2014 Knee (auto, via Sleeper)",
   "tag": "OUT"
@@ -261,6 +261,10 @@
  },
  "daquan felton": {
   "note": "Questionable (auto, via Sleeper)",
+  "tag": "RISK"
+ },
+ "darius cooper": {
+  "note": "Questionable \u2014 Knee (auto, via Sleeper)",
   "tag": "RISK"
  },
  "darnell mooney": {
@@ -452,7 +456,7 @@
   "tag": "OUT"
  },
  "gavin bartholomew": {
-  "note": "Out \u2014 Knee (auto, via Sleeper)",
+  "note": "IR \u2014 Knee - MCL (auto, via Sleeper)",
   "tag": "OUT"
  },
  "gee scott": {
@@ -703,10 +707,6 @@
   "note": "IR \u2014 Back (auto, via Sleeper)",
   "tag": "OUT"
  },
- "josh kattus": {
-  "note": "Questionable (auto, via Sleeper)",
-  "tag": "RISK"
- },
  "josh kelly": {
   "note": "Out \u2014 Coach's Decision (auto, via Sleeper)",
   "tag": "OUT"
@@ -749,6 +749,10 @@
  },
  "kejon owens": {
   "note": "Questionable \u2014 Illness (auto, via Sleeper)",
+  "tag": "RISK"
+ },
+ "keleki latu": {
+  "note": "Questionable \u2014 Thumb (auto, via Sleeper)",
   "tag": "RISK"
  },
  "kelly bryant": {
@@ -983,6 +987,10 @@
   "note": "Questionable (auto, via Sleeper)",
   "tag": "RISK"
  },
+ "rashid shaheed": {
+  "note": "Questionable \u2014 Ankle (auto, via Sleeper)",
+  "tag": "RISK"
+ },
  "rashod bateman": {
   "note": "Out \u2014 Illness (auto, via Sleeper)",
   "tag": "OUT"
@@ -1068,7 +1076,7 @@
   "tag": "OUT"
  },
  "stephen carlson": {
-  "note": "Out \u2014 Knee (auto, via Sleeper)",
+  "note": "IR \u2014 Knee - ACL (auto, via Sleeper)",
   "tag": "OUT"
  },
  "stone smartt": {
@@ -1110,10 +1118,6 @@
  "theo johnson": {
   "note": "Out \u2014 Coach's Decision (auto, via Sleeper)",
   "tag": "OUT"
- },
- "theo wease": {
-  "note": "Questionable \u2014 Groin (auto, via Sleeper)",
-  "tag": "RISK"
  },
  "thomas yassmin": {
   "note": "IR (auto, via Sleeper)",
